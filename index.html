@@ -138,6 +138,35 @@
   color: var(--accent);
   background: rgba(138, 90, 43, 0.08);         /* лёгкая подсветка тоном акцента */
 }
+
+  /* скрытый чекбокс-переключатель */
+.side-nav input { display: none; }
+
+/* по тапу на «Залы» — панель выезжает */
+.side-nav input:checked ~ .side-panel {
+  transform: translateX(0);
+}
+
+/* на телефоне: кнопка внизу справа, без вертикального текста */
+@media (max-width: 640px) {
+  .side-nav {
+    top: auto;
+    bottom: 20px;
+    transform: none;
+  }
+  .side-tab {
+    writing-mode: horizontal-tb;   /* обычный горизонтальный текст */
+    padding: 10px 16px;
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+  .side-panel {
+    top: auto;        /* панель раскрывается вверх от кнопки */
+    bottom: 0;
+    min-width: 190px;
+    padding: 12px 14px;
+  }
+}
 </style>
 </head>
 <body>
@@ -320,9 +349,10 @@
     <a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Начать осмотр заново</a>
   </section>
   <nav class="side-nav">
-  <div class="side-tab">Залы</div>
+  <input type="checkbox" id="sideToggle">
+  <label class="side-tab" for="sideToggle">Зал</label>
   <div class="side-panel">
-    <a href="#top">Обложка</a>
+    <a href="#top">Вступление</a>
     <a href="#hall1">I · Одиночество</a>
     <a href="#hall2">II · Сострадание</a>
     <a href="#hall3">III · Горе</a>
