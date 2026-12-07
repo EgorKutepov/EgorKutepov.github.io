@@ -169,6 +169,7 @@ html{scroll-behavior:smooth}
     padding: 12px 14px;
   }
 }
+  .painting img{width:100%;border-radius:8px;margin-bottom:28px;display:block}
 </style>
 </head>
 <body>
@@ -191,7 +192,7 @@ html{scroll-behavior:smooth}
     </div>
 
     <div class="painting">
-      <img src="1.jpg" alt="И. Крамской — Христос в пустыне" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="1.jpg" alt="И. Крамской — Христос в пустыне" >
       <h3>«Христос в пустыне»</h3>
       <p class="author">Иван Крамской &middot; 1872</p>
       <p class="label">Жизнь художника</p>
@@ -204,7 +205,7 @@ html{scroll-behavior:smooth}
     </div>
 
     <div class="painting">
-      <img src="2.jpeg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="2.jpeg" alt="Михаил Нестеров - Юность святого Сергия" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
       <h3>«Юность святого Сергия»</h3>
       <p class="author">Михаил Нестеров &middot; 1892–1893</p>
       <p class="label">Жизнь художника</p>
@@ -223,7 +224,7 @@ html{scroll-behavior:smooth}
     <p class="hall-sub">Тяжесть читается не в словах, а в плечах, в согнутой спине, в расстоянии между людьми.</p>
 
     <div class="painting">
-      <img src="3.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="3.jpg" alt="Илья Репин - Бурлаки на Волге" >
       <h3>«Бурлаки на Волге»</h3>
       <p class="author">Илья Репин &middot; 1870–1873</p>
       <p class="label">Жизнь художника</p>
@@ -236,7 +237,7 @@ html{scroll-behavior:smooth}
     </div>
 
     <div class="painting">
-      <img src="4.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="4.jpg" alt="Василий Перов - Тройка. Ученики" >
       <h3>«Тройка. Ученики»</h3>
       <p class="author">Василий Перов &middot; 1866</p>
       <p class="label">Жизнь художника</p>
@@ -255,7 +256,7 @@ html{scroll-behavior:smooth}
     <p class="hall-sub">Минута, которую нельзя вернуть, и вечность, которую не пережить.</p>
 
     <div class="painting">
-      <img src="5.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="5.jpg" alt="Илья Репин - Иван Грозный и сын его Иван" >
       <h3>«Иван Грозный и сын его Иван»</h3>
       <p class="author">Илья Репин &middot; 1885</p>
       <p class="label">Жизнь художника</p>
@@ -268,7 +269,7 @@ html{scroll-behavior:smooth}
     </div>
 
     <div class="painting">
-      <img src="6.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="6.jpg" alt="Исаак Левитан - Над вечным покоем" >
       <h3>«Над вечным покоем»</h3>
       <p class="author">Исаак Левитан &middot; 1894</p>
       <p class="label">Жизнь художника</p>
@@ -287,7 +288,7 @@ html{scroll-behavior:smooth}
     <p class="hall-sub">Весна приходит в картину как известие: ещё всё может измениться.</p>
 
     <div class="painting">
-      <img src="7.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="7.jpg" alt="Илья Репин - Не ждали">
       <h3>«Не ждали»</h3>
       <p class="author">Илья Репин &middot; 1884</p>
       <p class="label">Жизнь художника</p>
@@ -300,7 +301,7 @@ html{scroll-behavior:smooth}
     </div>
 
     <div class="painting">
-      <img src="8.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="8.jpg" alt="Алексей Саврасов - Грачи прилетели" >
       <h3>«Грачи прилетели»</h3>
       <p class="author">Алексей Саврасов &middot; 1871</p>
       <p class="label">Жизнь художника</p>
@@ -319,7 +320,7 @@ html{scroll-behavior:smooth}
     <p class="hall-sub">Когда ничего не происходит — и это самое тревожное.</p>
 
     <div class="painting">
-      <img src="9.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="9.jpg" alt="Иван Крамской - Неизвестная">
       <h3>«Неизвестная»</h3>
       <p class="author">Иван Крамской &middot; 1883</p>
       <p class="label">Жизнь художника</p>
@@ -332,7 +333,7 @@ html{scroll-behavior:smooth}
     </div>
 
     <div class="painting">
-      <img src="0.jpg" alt="" style="width:100%;border-radius:8px;margin-bottom:28px;display:block">
+      <img src="0.jpg" alt="Виктор Васнецов - Богатыри" >
       <h3>«Богатыри»</h3>
       <p class="author">Виктор Васнецов &middot; 1876–1898</p>
       <p class="label">Жизнь художника</p>
@@ -350,10 +351,12 @@ html{scroll-behavior:smooth}
     <p><em>Ни одна из этих работ не начиналась с намерения «нарисовать переживание». Художники писали то, что знали: реку, комнату, чужие плечи, весеннее небо. А внутреннее — усталость, страх, вера, надежда — оседало в выборе цвета, в длине тени, в том, куда смотрит герой и почему он молчит.</em></p>
     <a class="btn" href="#top">Начать осмотр заново</a>
   </section>
-  <nav class="side-nav">
+</main>
+</body>
+    <nav class="side-nav">
   <input type="checkbox" id="sideToggle">
   <label class="side-tab" for="sideToggle">Зал</label>
-  <div class="side-panel">
+  <div class="side-panel" onclick="document.getElementById('sideToggle').checked=false">
     <a href="#top">Вступление</a>
     <a href="#hall1">I · Одиночество</a>
     <a href="#hall2">II · Сострадание</a>
@@ -362,7 +365,4 @@ html{scroll-behavior:smooth}
     <a href="#hall5">V · Напряжение</a>
   </div>
 </nav>
-
-</main>
-</body>
 </html>
