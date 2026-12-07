@@ -77,20 +77,20 @@
   @media(max-width:600px){.painting{padding:24px}}
   .side-nav {
   position: fixed;
-  top: 50%;                 /* по центру по вертикали */
+  top: 50%;
   right: 0;
   transform: translateY(-50%);
   z-index: 200;
 }
 
-/* узкая вертикальная полоска-«ушко», видна всегда */
+/* «ушко» с надписью Залы */
 .side-tab {
   writing-mode: vertical-rl;
-  background: rgba(22, 19, 15, 0.75);
-  border: 1px solid var(--line);
+  background: rgba(255, 239, 222, 0.75);      /* ваша панель FF EF DE, полупрозрачная */
+  border: 1px solid var(--accent);
   border-right: none;
   border-radius: 8px 0 0 8px;
-  color: var(--accent);
+  color: var(--accent);                        /* тёплый коричневый 8a5a2b */
   letter-spacing: 3px;
   font-size: 12px;
   text-transform: uppercase;
@@ -98,15 +98,16 @@
   cursor: pointer;
 }
 
-/* панель с пунктами — спрятана за правым краем */
+/* панель — полупрозрачная, под ней видно страницу */
 .side-panel {
   position: absolute;
   top: 0;
   right: 0;
-  transform: translateX(100%);   /* убрана за экран */
-  background: rgba(22, 19, 15, 0.85);
+  transform: translateX(100%);
+  background: rgba(255, 239, 222, 0.85);
   backdrop-filter: blur(8px);
-  border: 1px solid var(--line);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--accent);
   border-right: none;
   border-radius: 8px 0 0 8px;
   padding: 16px 18px;
@@ -114,16 +115,16 @@
   flex-direction: column;
   gap: 4px;
   min-width: 200px;
-  transition: transform 0.3s ease;  /* плавный выезд */
+  transition: transform 0.3s ease;
+  box-shadow: -6px 6px 24px rgba(91, 16, 13, 0.08);
 }
 
-/* при наведении на «ушко» или на саму панель — выезжает */
 .side-nav:hover .side-panel {
   transform: translateX(0);
 }
 
 .side-panel a {
-  color: var(--text-dim);
+  color: #5B100D;                              /* бордовый, как основной текст */
   text-decoration: none;
   font-size: 14px;
   letter-spacing: 1px;
@@ -135,7 +136,7 @@
 
 .side-panel a:hover {
   color: var(--accent);
-  background: rgba(201, 163, 92, 0.08);
+  background: rgba(138, 90, 43, 0.08);         /* лёгкая подсветка тоном акцента */
 }
 </style>
 </head>
