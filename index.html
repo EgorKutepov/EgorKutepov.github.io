@@ -75,6 +75,68 @@
   .btn:hover{background:var(--accent);color:#5B100D}
 
   @media(max-width:600px){.painting{padding:24px}}
+  .side-nav {
+  position: fixed;
+  top: 50%;                 /* по центру по вертикали */
+  right: 0;
+  transform: translateY(-50%);
+  z-index: 200;
+}
+
+/* узкая вертикальная полоска-«ушко», видна всегда */
+.side-tab {
+  writing-mode: vertical-rl;
+  background: rgba(22, 19, 15, 0.75);
+  border: 1px solid var(--line);
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  color: var(--accent);
+  letter-spacing: 3px;
+  font-size: 12px;
+  text-transform: uppercase;
+  padding: 18px 8px;
+  cursor: pointer;
+}
+
+/* панель с пунктами — спрятана за правым краем */
+.side-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translateX(100%);   /* убрана за экран */
+  background: rgba(22, 19, 15, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 200px;
+  transition: transform 0.3s ease;  /* плавный выезд */
+}
+
+/* при наведении на «ушко» или на саму панель — выезжает */
+.side-nav:hover .side-panel {
+  transform: translateX(0);
+}
+
+.side-panel a {
+  color: var(--text-dim);
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  transition: color 0.2s, background 0.2s;
+}
+
+.side-panel a:hover {
+  color: var(--accent);
+  background: rgba(201, 163, 92, 0.08);
+}
 </style>
 </head>
 <body>
@@ -256,6 +318,17 @@
     <p><em>Ни одна из этих работ не начиналась с намерения «нарисовать переживание». Художники писали то, что знали: реку, комнату, чужие плечи, весеннее небо. А внутреннее — усталость, страх, вера, надежда — оседало в выборе цвета, в длине тени, в том, куда смотрит герой и почему он молчит.</em></p>
     <a class="btn" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Начать осмотр заново</a>
   </section>
+  <nav class="side-nav">
+  <div class="side-tab">Залы</div>
+  <div class="side-panel">
+    <a href="#top">Обложка</a>
+    <a href="#hall1">I · Одиночество</a>
+    <a href="#hall2">II · Сострадание</a>
+    <a href="#hall3">III · Горе</a>
+    <a href="#hall4">IV · Надежда</a>
+    <a href="#hall5">V · Напряжение</a>
+  </div>
+</nav>
 
 </main>
 </body>
