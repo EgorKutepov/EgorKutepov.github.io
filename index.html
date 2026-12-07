@@ -86,18 +86,25 @@ html{scroll-behavior:smooth}
 }
 
 /* «ушко» с надписью Залы */
+
 .side-tab {
   writing-mode: vertical-rl;
-  background: rgba(255, 239, 222, 0.75);      /* ваша панель FF EF DE, полупрозрачная */
-  border: 1px solid var(--accent);
+  background: #8a5a2b;                    /* плотный коричневый, как --accent */
+  border: 1px solid #5B100D;
   border-right: none;
   border-radius: 8px 0 0 8px;
-  color: var(--accent);                        /* тёплый коричневый 8a5a2b */
+  color: #FFEFDE;                         /* светлый текст на коричневом */
   letter-spacing: 3px;
-  font-size: 12px;
+  font-size: 13px;
   text-transform: uppercase;
-  padding: 18px 8px;
+  padding: 18px 10px;
   cursor: pointer;
+  box-shadow: -4px 4px 18px rgba(91, 16, 13, 0.25);  /* тень отделяет от фона */
+  transition: background 0.2s;
+}
+
+.side-tab:hover {
+  background: #5B100D;                    /* при наведении — темнее, в бордовый */
 }
 
 /* панель — полупрозрачная, под ней видно страницу */
@@ -106,10 +113,10 @@ html{scroll-behavior:smooth}
   top: 0;
   right: 0;
   transform: translateX(100%);
-  background: rgba(255, 239, 222, 0.85);
+  background: rgba(255, 239, 222, 0.95);   /* было 0.85 */
+  border: 1px solid #5B100D;
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid var(--accent);
   border-right: none;
   border-radius: 8px 0 0 8px;
   padding: 16px 18px;
@@ -119,10 +126,6 @@ html{scroll-behavior:smooth}
   min-width: 200px;
   transition: transform 0.3s ease;
   box-shadow: -6px 6px 24px rgba(91, 16, 13, 0.08);
-}
-
-.side-nav:hover .side-panel {
-  transform: translateX(0);
 }
 
 .side-panel a {
